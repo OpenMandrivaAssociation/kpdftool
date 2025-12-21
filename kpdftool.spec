@@ -6,6 +6,7 @@ License:	GPLv3+
 Group:		Text tools
 URL:		https://www.kde-apps.org/content/show.php?content=33194
 Source:		33194-kpdftool-%{version}.zip
+BuildRequires:	make
 BuildRequires:	qt4-devel
 Suggests:	imagemagick
 Suggests:	ghostscript
